@@ -1,0 +1,1 @@
+FieldNote records site inspections on tablets before crews leave the site. Each inspection has 12 checklist items. The app scores whether each item is safe, at risk, or failed. Inspection photos are stored separately for each client so one client's photos never appear in another client's report.
